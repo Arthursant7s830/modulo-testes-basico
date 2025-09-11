@@ -1,11 +1,3 @@
-const meuPedido = {
-    itens: [
-        { nome: 'Poção de vida', valor: 100 },
-        { nome: 'espada de prata', valor: 1000 },
-        { nome: 'Entrega', valor: 40, entrega: true }
-    ]
-}
-
 const calcularValorPedido = pedido => {
     const valorProduto = pedido.itens
     .filter( item => !item.entrega)
@@ -20,4 +12,4 @@ const calcularValorPedido = pedido => {
     }
 }
 
-console.log(calcularValorPedido(meuPedido));
+module.exports = calcularValorPedido
